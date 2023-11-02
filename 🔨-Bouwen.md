@@ -101,3 +101,26 @@ Zoals erboven uitgelegd, moet je de HTML-code in een ```<template></template>```
     </main>
 </template>
 ```
+
+## Router
+Deze code configureert Vue Router voor een Vue.js-toepassing. Vue Router is een routingbibliotheek voor Vue.js waarmee je de navigatie kunt beheren.
+
+```vue
+// Deze code configureert Vue Router voor een Vue.js-toepassing
+import { createRouter, createWebHistory } from "vue-router";
+
+import Home from "../components/Home.vue";
+
+const router = createRouter({
+    history: createWebHistory(import.meta.env.BASE_URL),
+    routes: [
+        {
+            path: "/",
+            name: "home",
+            component: Home,
+        },
+    ],
+});
+
+export default router;
+```
