@@ -105,7 +105,7 @@ Zoals erboven uitgelegd, moet je de HTML-code in een ```<template></template>```
 ## Router
 Deze code configureert Vue Router voor een Vue.js-toepassing. Vue Router is een routingbibliotheek voor Vue.js waarmee je de navigatie kunt beheren.
 
-```vue
+```js
 // Deze code configureert Vue Router voor een Vue.js-toepassing
 import { createRouter, createWebHistory } from "vue-router";
 
@@ -124,3 +124,22 @@ const router = createRouter({
 
 export default router;
 ```
+
+## Main.js
+Zie hieronder voor de code uitleg
+```js
+// Deze code initialiseert een Vue.js-applicatie, configureert de router voor navigatie, en bevestigt
+// de applicatie aan een specifiek DOM-element met de ID "app" om deze weer te geven en te laten werken.
+import { createApp } from "vue";
+
+import App from "./App.vue";
+import router from "./router";
+
+const app = createApp(App);
+
+app.use(router);
+app.mount("#app");
+```
+
+## <style scoped>
+Vue.js heeft een hele handige functie. Het heet ```<style scoped```. Wanneer je de style-tag in een component aanmaakt en de scoped-modifier gebruikt (<style scoped>), worden de stijlen beperkt tot alleen de elementen in dat component. Dit betekent dat de stijlen die je binnen de style-tag definieert, niet buiten dat specifieke component van invloed zijn op andere delen.
