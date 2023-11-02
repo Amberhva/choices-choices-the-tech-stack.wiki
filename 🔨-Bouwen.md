@@ -143,3 +143,5 @@ app.mount("#app");
 
 ## <style scoped>
 Vue.js heeft een hele handige functie. Het heet ```<style scoped```. Wanneer je de style-tag in een component aanmaakt en de scoped-modifier gebruikt (<style scoped>), worden de stijlen beperkt tot alleen de elementen in dat component. Dit betekent dat de stijlen die je binnen de style-tag definieert, niet buiten dat specifieke component van invloed zijn op andere delen.
+
+![image](https://github.com/Amberhva/choices-choices-the-tech-stack/assets/112861033/5f2d6b2d-ea53-4b49-bae1-39cd8f6df4bc)
