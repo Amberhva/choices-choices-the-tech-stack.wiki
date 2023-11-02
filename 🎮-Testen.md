@@ -1,0 +1,2 @@
+## Justify your teck stack
+Bij de deeltaak heb ik deze testen gedaan, aangezien we ook onderzoek moesten doen. Je kan de testen hier vinden: [Lighthouse test resultaten](https://github.com/Amberhva/choices-choices-justify-your-tech-stack/wiki/User-Experience-(UX)#lighthouse-test-resultaten)
